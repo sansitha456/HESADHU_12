@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sinhala-first NVQ Level 4 Computer Hardware Technician learning and exam preparation website.">
+<title>HESADHU TECH | NVQ 4 Computer Hardware Technician</title>
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#17243a;--muted:#65748b;--blue:#2457d6;--blue2:#eaf0ff;--teal:#087e78;--line:#e3e9f2;--dark:#101b31;--shadow:0 12px 35px rgba(23,36,58,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Sinhala","Iskoola Pota",sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.topbar{background:var(--dark);color:#fff;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}.topbar span{opacity:.85}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#2457d6,#08a69c);display:grid;place-items:center;color:#fff;font-size:20px}.navlinks{display:flex;gap:18px;align-items:center;font-size:14px;color:var(--muted)}.navlinks a:hover{color:var(--blue)}.menu{display:none;border:0;background:var(--blue2);padding:8px 12px;border-radius:9px}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}.hero{background:linear-gradient(120deg,#101b31 0%,#183b79 62%,#087e78 130%);color:#fff;padding:66px 0 58px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}.eyebrow{display:inline-block;color:#bcd0ff;background:#ffffff17;border:1px solid #ffffff25;padding:5px 12px;border-radius:30px;font-size:13px}.hero h1{font-size:clamp(30px,5vw,49px);line-height:1.2;margin:18px 0}.hero p{color:#d7e2f7;max-width:700px;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;display:inline-block}.primary{background:#fff;color:#173b83}.secondary{background:#ffffff18;color:#fff;border:1px solid #ffffff55}.hero-card{background:#ffffff12;border:1px solid #ffffff2b;border-radius:20px;padding:24px;box-shadow:0 20px 60px #0002}.hero-card .big{font-size:42px;font-weight:800}.hero-card p{margin:4px 0}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.stat{background:#ffffff12;border-radius:12px;padding:12px;text-align:center}.stat b{display:block;font-size:20px}.section{padding:54px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}.section h2{font-size:27px;margin:0 0 5px}.muted{color:var(--muted)}.small{font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.card .ico{font-size:25px}.card h3{margin:8px 0 4px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}.sidebar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;position:sticky;top:82px}.sidebar h3{margin:0 0 10px}.sidebar a{display:block;padding:9px 10px;border-radius:8px;color:var(--muted);font-size:14px}.sidebar a:hover{background:var(--blue2);color:var(--blue)}.content{min-width:0}.search{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:11px;font-size:15px;margin-bottom:16px;outline-color:var(--blue)}.module{background:#fff;border:1px solid var(--line);border-radius:15px;margin-bottom:13px;overflow:hidden}.module summary{list-style:none;cursor:pointer;padding:17px 19px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}.module summary::-webkit-details-marker{display:none}.module summary:after{content:"＋";color:var(--blue);font-size:20px}.module[open] summary:after{content:"−"}.module-body{padding:0 19px 20px;border-top:1px solid var(--line)}.module-body h4{margin:16px 0 4px;color:#173b83}.module-body p,.module-body li{font-size:14px}.tag{display:inline-block;background:var(--blue2);color:#244da9;padding:3px 9px;border-radius:30px;font-size:11px;margin-right:5px}.callout{background:#eff8f7;border-left:4px solid var(--teal);padding:12px 14px;border-radius:8px;margin:13px 0;font-size:14px}.warning{background:#fff7e9;border-left:4px solid #e49a21;padding:12px 14px;border-radius:8px;margin:13px 0;font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:#eef3ff}.quizbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.q{padding:15px 0;border-bottom:1px solid var(--line)}.q:last-child{border:0}.q label{display:block;font-size:14px;margin:6px 0;cursor:pointer}.quizbox button{margin-top:15px;background:var(--blue);color:white}.result{font-weight:700;margin-top:12px}.checklist label{display:flex;gap:9px;margin:10px 0;font-size:14px}.checklist input{accent-color:var(--blue);width:17px;height:17px}.glossary{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.term{padding:12px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:14px}.term b{color:#214eb0}footer{background:var(--dark);color:#d7e2f7;padding:30px 0;margin-top:30px}footer p{font-size:13px;color:#aebbd1}.hide{display:none!important}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.sidebar{position:static}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:white;padding:15px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu{display:block}}
+@media(max-width:560px){.cards,.two,.glossary{grid-template-columns:1fr}.hero{padding:45px 0}.section{padding:38px 0}.section-head{display:block}.statrow{grid-template-columns:repeat(3,1fr)}.stat{padding:8px 4px}.stat b{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>🇱🇰 Sinhala-first technical learning</span><span>NVQ Level 4 • Computer Hardware Technician • Study + Practice</span></div>
+<header><nav class="nav"><a class="brand" href="#home"><span class="logo">⚙</span><span>HESADHU TECH </span></a><button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">☰ Menu</button><div class="navlinks"><a href="#course">පාඩම් / Lessons</a><a href="#practical">Practical</a><a href="#exam">Exam Prep</a><a href="#glossary">Glossary</a></div></nav></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">NVQ LEVEL 4 • STUDY GUIDE</span><h1>Computer Hardware Technician<br><span style="color:#9fe8df">සිංහලෙන් ඉගෙන ගනිමු</span></h1><p>Computer hardware, assembly, operating systems, networking, maintenance සහ troubleshooting මුල සිට ක්‍රමානුකූලව ඉගෙන ගන්න. English technical terms සහ exam practice එකම තැනක.</p><div class="actions"><a class="btn primary" href="#course">පාඩම් ආරම්භ කරන්න →</a><a class="btn secondary" href="#exam">විභාගයට සූදානම් වෙන්න</a></div></div><div class="hero-card"><div class="big">NVQ 4</div><p>Computer Hardware Technician</p><div class="statrow"><div class="stat"><b>12</b><span class="small">Modules</span></div><div class="stat"><b>30+</b><span class="small">Topics</span></div><div class="stat"><b>∞</b><span class="small">Practice</span></div></div><p class="small" style="margin-top:17px">Learn • Practise • Troubleshoot • Revise</p></div></div></section>
+
+<section class="section"><div class="wrap"><div class="section-head"><div><h2>මෙම පාඨමාලාවෙන් ඔබට ලැබෙන්නේ</h2><div class="muted">What you will learn</div></div></div><div class="cards">
+<div class="card"><div class="ico">🧩</div><h3>Hardware Fundamentals</h3><p>PC parts, motherboard, CPU, RAM, storage, PSU සහ peripherals හඳුනාගැනීම.</p></div>
+<div class="card"><div class="ico">🔧</div><h3>Assembly & Disassembly</h3><p>නිවැරදි tools භාවිතයෙන් PC එකක් assemble/disassemble කිරීම.</p></div>
+<div class="card"><div class="ico">🖥️</div><h3>OS & Software</h3><p>Windows installation, drivers, partitions, updates සහ basic troubleshooting.</p></div>
+<div class="card"><div class="ico">🌐</div><h3>Networking</h3><p>Ethernet cables, IP addressing, router, switch සහ connectivity tests.</p></div>
+<div class="card"><div class="ico">🛠️</div><h3>Maintenance & Repair</h3><p>Preventive maintenance, fault diagnosis, safe repair සහ documentation.</p></div>
+<div class="card"><div class="ico">📝</div><h3>Exam Preparation</h3><p>කෙටි සටහන්, practical checklists, sample questions සහ revision.</p></div>
+</div></div></section>
+
+<section class="section" id="course" style="background:#edf2fa"><div class="wrap"><div class="section-head"><div><h2>සම්පූර්ණ පාඩම් මාලාව</h2><div class="muted">Course modules — click each module to open the lessons.</div></div></div><div class="layout">
+<aside class="sidebar"><h3>📚 Modules</h3><a href="#m1">01. Safety & Tools</a><a href="#m2">02. Computer Fundamentals</a><a href="#m3">03. Motherboard & CPU</a><a href="#m4">04. RAM & Storage</a><a href="#m5">05. PSU & Cooling</a><a href="#m6">06. Peripherals</a><a href="#m7">07. PC Assembly</a><a href="#m8">08. BIOS / UEFI</a><a href="#m9">09. OS & Software</a><a href="#m10">10. Networking Basics</a><a href="#m11">11. Troubleshooting</a><a href="#m12">12. Maintenance & Service</a></aside>
+<div class="content"><input class="search" id="lessonSearch" placeholder="පාඩමක් සොයන්න... Search: RAM, BIOS, PSU, network" oninput="filterLessons()">
+
+<details class="module" id="m1" open><summary>01. Electrical Safety, ESD & Workshop Tools <span class="tag">Foundation</span></summary><div class="module-body">
+<h4>1.1 ආරක්ෂාව (Safety)</h4><p>Computer එකක් විවෘත කිරීමට පෙර shutdown කර power cable එක ඉවත් කරන්න. PSU එකේ ඇතුළත high voltage ඉතිරි විය හැකි නිසා PSU casing එක විවෘත නොකරන්න.</p>
+<ul><li>Power off and unplug before servicing.</li><li>Use an ESD wrist strap or regularly ground yourself safely.</li><li>Work on a clean, dry, well-lit bench.</li><li>Never force connectors; check orientation first.</li></ul>
+<h4>1.2 ESD (Electrostatic Discharge)</h4><p>ශරීරයේ එකතු වූ static electricity එක electronic components වලට හානි කිරීම ESD ලෙස හඳුන්වයි. RAM, CPU සහ motherboard අල්ලන විට edges වලින් අල්ලන්න;</p>
+<h4>1.3 Workshop tools</h4><p>Phillips screwdriver, flat screwdriver, ESD strap, cable ties, soft brush, compressed air, thermal paste, multimeter, flashlight සහ bootable USB වැනි tools හඳුනාගන්න.</p>
+<div class="callout"><b>Exam point:</b> ESD = Electrostatic Discharge. It can damage sensitive electronic components even when the damage is not visible.</div></div></details>
+
+<details class="module" id="m2"><summary>02. Computer Fundamentals & System Types</summary><div class="module-body">
+<h4>2.1 Computer එකක් කියන්නේ කුමක්ද?</h4><p>Computer යනු data ලබාගෙන (Input), ඒවා process කර, information ලබාදී (Output), අවශ්‍ය විට save කරන electronic device එකකි.</p><p><b>IPO cycle:</b> Input → Processing → Output → Storage.</p>
+<h4>2.2 Hardware / Software</h4><div class="two"><div><b>Hardware</b><p>අතින් ස්පර්ශ කළ හැකි භෞතික කොටස්. උදා: monitor, keyboard, motherboard.</p></div><div><b>Software</b><p>Hardware එකට කාර්යයන් කරවීමට උපදෙස් ලබාදෙන programs. උදා: Windows, browser.</p></div></div>
+<h4>2.3 Computer types</h4><p>Desktop, laptop, workstation, server, tablet සහ embedded computer. Desktop සාමාන්‍යයෙන් upgrade/repair කිරීමට පහසුයි; laptop components compact සහ model-specific විය හැක.</p>
+<h4>2.4 Data units</h4><p>Bit = binary digit (0 or 1). 8 bits = 1 byte. Storage sizes: KB, MB, GB, TB. සාමාන්‍යයෙන් 1 KB = 1024 bytes ලෙස ඉගැන්වුවත් drive manufacturers දශම ඒකක භාවිත කළ හැක.</p></div></details>
+
+<details class="module" id="m3"><summary>03. Motherboard, CPU & Expansion Slots</summary><div class="module-body">
+<h4>3.1 Motherboard</h4><p>Motherboard යනු CPU, RAM, storage සහ අනෙකුත් components එකිනෙකට සම්බන්ධ කරන ප්‍රධාන circuit board එකයි.</p><p>ප්‍රධාන කොටස්: CPU socket, DIMM slots, chipset, VRM, ATX power connector, SATA ports, M.2 slot, PCIe slots, BIOS/UEFI chip, CMOS battery සහ rear I/O.<br><br>ජනප්‍රිය  motherboard brands <br>
+    1.ASUS <br>2.Msi <br>3.ASRock<br> 4.ECS<br> 5.Gigabyte
+</p>
+<h4>3.2 CPU (Central Processing Unit)</h4><p>CPU එක instructions process කරන ප්‍රධාන processor එකයි. Cores යනු processing units; threads මඟින් එකවර වැඩ කළ හැකි execution paths නිරූපණය කරයි. Clock speed සාමාන්‍යයෙන් GHz වලින් දක්වයි. CPU socket සහ motherboard compatibility අනිවාර්යයෙන් පරීක්ෂා කරන්න.</p>
+<h4>3.3 Form factors & slots</h4><p>Motherboard form factors: ATX, Micro-ATX, Mini-ITX. Expansion සඳහා PCI Express (PCIe) slots භාවිත කරයි. GPU සාමාන්‍යයෙන් PCIe x16 slot එකට සම්බන්ධ කරයි.</p>
+<img src="mb.jpg"></divimg>
+<div class="warning"><b>වැදගත්:</b> CPU එකක් තෝරන විට socket එක පමණක් නොව chipset support, BIOS version, RAM type සහ motherboard CPU support list පරීක්ෂා කරන්න.</div></div></details>
+
+<details class="module" id="m4"><summary>04. RAM, ROM & Storage Devices</summary><div class="module-body">
+<h4>4.1 RAM</h4><p>RAM (Random Access Memory) යනු computer එක ක්‍රියාත්මක වන විට දැනට භාවිත කරන data/programs තාවකාලිකව තබාගන්නා volatile memory එකකි. Volatile (වොලටයිල්) යනු පරිගණකයේ විදුලිය විසන්ධි කළ විට එහි ගබඩා කර ඇති දත්ත නැතිවී යන ස්වභාවයයි.
+
+<br>උදාහරණය: RAM<br>
+RAM යනු Volatile Memory එකකි.<br>
+පරිගණකය ON තිබෙන විට දත්ත තාවකාලිකව ගබඩා කරයි.<br>
+පරිගණකය OFF කළ විට එම දත්ත නැතිවෙයි.<br>
+Non-Volatile (නොන් වොලටයිල්) යනු විදුලිය විසන්ධි කළත් දත්ත මැකී නොයන ස්වභාවයයි.<br>
+
+උදාහරණ: ROM, HDD, SSD.</p><p>DDR generations: DDR, DDR2, DDR3, DDR4, DDR5. ඒවායේ notch, voltage, speed සහ pin layout වෙනස් බැවින් එකිනෙකට මාරු කර භාවිත කළ නොහැක.
+    DDR Version එක අඳුරගන්න ක්‍රම <br> <h5>1.Voltage එකෙන් <h5></p>2.5 V = DDR 1 <br>1.8 V = DDR 2 <br>1.5 V = DDR 3 <br>1.2 V = DDR 4 <br>1.1 V = DDR 5 <br><h5> 2.PC no එකෙන් <h5> Pc1 = DDR 1,pc2 = DDR2 etc..
+</p>
+<h4>4.2 ROM / Firmware</h4><p>ROM යනු non-volatile memory සංකල්පයකි. Motherboard firmware (BIOS/UEFI) flash memory තුළ තබා ඇත. Firmware startup hardware initialize කර boot process ආරම්භ කරයි.</p>
+<h4>4.3 Storage comparison</h4><div class="tablewrap"><table><tr><th>Device</th><th>තාක්ෂණය</th><th>විශේෂත්වය</th></tr><tr><td>HDD</td><td>Magnetic spinning disks</td><td>විශාල capacity, moving parts, සාපේක්ෂව මන්දගාමී</td></tr><tr><td>SATA SSD</td><td>Flash memory / SATA</td><td>HDD වලට වඩා වේගවත්, moving parts නැත</td></tr><tr><td>NVMe SSD</td><td>Flash memory / PCIe</td><td>ඉහළ වේගය, M.2 form factor බහුලයි</td></tr></table></div>
+<p>Partition = storage device එකේ logical section එකක්. File system examples: NTFS, FAT32, exFAT.</p></div></details>
+
+<details class="module" id="m5"><summary>05. Power Supply Unit (PSU), Cooling & Thermal Materials</summary><div class="module-body">
+<h4>5.1 PSU</h4><p>PSU (Power Supply Unit) AC mains power එක PC components වලට අවශ්‍ය DC voltages බවට පරිවර්තනය කරයි. Common rails: +12V, +5V, +3.3V. Main connectors: 24-pin ATX, 4/8-pin CPU EPS, PCIe GPU power, SATA power.</p>
+<p>CPU EPS 4+4 connector සහ PCIe GPU 6+2 connector එක සමාන ලෙස පෙනුණත් ඒවා වෙනස්ය. PSU label, cable marking සහ manual පරීක්ෂා කර නිවැරදි connector එක පමණක් භාවිත කරන්න.</p>
+<h4>5.2 Cooling</h4><p>CPU heatsink සහ fan තාපය ඉවත් කරයි. Case fans airflow සකස් කරයි. Thermal paste CPU සහ heatsink අතර ඉතා කුඩා gaps පුරවයි. Thermal pads/putty ඇතැම් VRM හෝ memory components සඳහා නිෂ්පාදකයා නියම කරන පරිදි භාවිත කරයි.</p>
+<h4>5.3 Symptoms</h4><ul><li>Overheating: fan/airflow blockage, dust, poor heatsink contact.</li><li>Random shutdown: overheating, power issue, faulty component.</li><li>No power: wall outlet, cable, PSU switch, front-panel connection සහ PSU පරීක්ෂා කරන්න.</li></ul>
+<div class="warning">PSU එක විවෘත නොකරන්න. Live mains voltage මැනීම පුහුණුව සහ සුදුසු ආරක්ෂක ක්‍රම නොමැතිව නොකරන්න.</div></div></details>
+
+<details class="module" id="m6"><summary>06. Input, Output & Peripheral Devices</summary><div class="module-body">
+<h4>6.1 Input devices</h4><p>Keyboard, mouse, scanner, microphone, webcam සහ barcode reader මඟින් data computer එකට ඇතුළත් කරයි.</p>
+<h4>6.2 Output devices</h4><p>Monitor, printer, speaker සහ projector මඟින් processed information පරිශීලකයාට ලබාදෙයි.</p>
+<h4>6.3 Ports & connectors</h4><p>USB-A/USB-C, HDMI, DisplayPort, VGA, RJ45 Ethernet, 3.5 mm audio, SATA සහ power connectors හඳුනාගන්න. USB-C යනු connector shape එකක්; හැම USB-C port එකකම එකම speed/features නොමැත.</p>
+<h4>6.4 Printer basics</h4><p>Inkjet printer ink droplets භාවිත කරයි. Laser printer toner සහ imaging process භාවිත කරයි. Paper jam, low ink/toner, driver issue, connectivity සහ print queue errors මූලිකව හඳුනාගන්න.</p></div></details>
+
+<details class="module" id="m7"><summary>07. PC Assembly & Disassembly — Practical</summary><div class="module-body">
+<h4>7.1 Assembly sequence</h4><ol><li>Work area සකස් කර power disconnect කර ESD precautions ගන්න.</li><li>Case එක සහ motherboard standoffs පරීක්ෂා කරන්න.</li><li>CPU නිවැරදි orientation එකෙන් socket එකට සවි කරන්න; බලෙන් තද නොකරන්න.</li><li>Thermal paste නිෂ්පාදක උපදෙස් අනුව යොදා CPU cooler සවි කරන්න.</li><li>RAM slots motherboard manual අනුව සවි කරන්න.</li><li>Motherboard case එකට සවි කර 24-pin ATX සහ CPU EPS power සම්බන්ධ කරන්න.</li><li>Storage, GPU සහ front-panel connectors සවි කරන්න.</li><li>Fans, cables සහ clearances පරීක්ෂා කර first boot කරන්න.</li></ol>
+<h4>7.2 Before power-on checklist</h4><p>Loose screws නැද්ද? CPU cooler සවිද? CPU_FAN connected ද? RAM fully seated ද? Correct power connectors ද? No cable fan එකට වැටී තිබේද? Monitor correct output එකට සම්බන්ධද?</p>
+<h4>7.3 Disassembly</h4><p>Ram > Psu Cables > Data Cables > Psu(power supply unit) > Devices > Motherboard > Cpu</p>
+<div class="callout"><b>Practical exam tip:</b> වැඩ කරන අතරතුර safety, correct tool selection, component handling, cable management සහ final testing assessor ට පැහැදිලිව පෙන්වන්න.</div></div></details>
+
+<details class="module" id="m8"><summary>08. BIOS / UEFI, POST & Boot Process</summary><div class="module-body">
+<h4>8.1 BIOS / UEFI</h4><p>BIOS යනු පරිගණකයේ මූලික Hardware පාලනය කර Operating System එක ආරම්භ කිරීමට උපකාරී වන පැරණි Firmware පද්ධතියකි.
+<br> UEFI යනු BIOS වෙනුවට භාවිත වන නවීන Firmware අතුරුමුහුණතකි.</p>
+<h4>8.2 POST</h4><p>POST = 
+POST (Power-On Self-Test) යනු පරිගණකය ක්‍රියාත්මක කරන අවස්ථාවේදී BIOS/UEFI මඟින් පරිගණකයේ මූලික දෘඩාංග (Hardware) නිවැරදිව ක්‍රියාත්මක වේදැයි පරීක්ෂා කිරීමේ ක්‍රියාවලියයි.
+
+සිංහල තේරුම: බලය ලබාදී පරිගණකය ස්වයං පරීක්ෂාවට ලක් කිරීම.<br>
+
+POST මඟින් පරීක්ෂා කරන්නේ මොනවාද?<br>
+RAM නිවැරදිව ක්‍රියාත්මක වේද?<br>
+
+CPU නිවැරදිව ක්‍රියාත්මක වේද?<br>
+
+Keyboard වැනි මූලික උපාංග හඳුනාගත හැකිද?<br>
+
+Display Adapter ක්‍රියාත්මක වේද?<br>
+
+අනෙකුත් මූලික Hardware නිවැරදිද?</p>
+<h4>8.3 Boot sequence</h4><p>Power on → firmware initialization / POST → boot device selection → bootloader → operating system loading → login.</p>
+<h4>8.4 CMOS battery</h4><p>CMOS Battery යනු Motherboard එකේ සවිකර ඇති කුඩා කාසි හැඩැති බැටරියකි.
+
+මෙය පරිගණකය විදුලියෙන් විසන්ධි කර තිබුණත් BIOS/UEFI සැකසුම්වල ඇතැම් තොරතුරු සහ පරිගණකයේ දිනය හා වේලාව පවත්වාගෙන යාමට අවශ්‍ය බලය සපයයි.
+<br>CMOS Battery එකෙන් සිදුවන කාර්යයන්<br>
+1. පරිගණකයේ දිනය (Date) සහ වේලාව (Time) පවත්වාගෙන යයි.<br>
+2. BIOS/UEFI සැකසුම් රඳවා තබාගැනීමට උපකාරී වේ.<br>
+3. පරිගණකය විදුලියෙන් විසන්ධි කළ විටත් Real-Time Clock (RTC) එක ක්‍රියාත්මක වීමට බලය සපයයි.<br>
+CMOS Battery එකේ දෝෂයක් ඇති වුවහොත්?
+පරිගණකයේ දිනය සහ වේලාව නැවත නැවත වෙනස් විය හැකිය.<br>
+BIOS සැකසුම් නැතිවීමට හෝ Default Settings වෙත යාමට ඉඩ ඇත.<br>
+CMOS Battery Error පණිවිඩයක් පෙන්විය හැකිය.</p></div></details>
+
+<details class="module" id="m9"><summary>09. Operating Systems, Drivers & Software Installation</summary><div class="module-body">
+<h4>9.1 Operating System</h4><p>Operating System (OS) යනු  පරිගණකය හා පුද්ගලයා අතර අන්තර් සම්බන්ධතාවය ගොඩනඟන පද්ධති මෘදුකාංගයකි. Examples: Windows, Linux , Mac Os , Android.</p>
+<h4>9.2 Installation workflow</h4><ol><li>Minimum requirements සහ hardware compatibility බලන්න.</li><li>වැදගත් files backup කර user permission ලබාගන්න.</li><li>Official installation media සකස් කරන්න.</li><li>BIOS/UEFI boot menu එකෙන් USB boot කරන්න.</li><li>Correct disk/partition තෝරා installation කරන්න.</li><li>Drivers, updates, security settings සහ applications සකස් කරන්න.</li><li>Device Manager සහ basic functions පරීක්ෂා කරන්න.</li></ol>
+<h4>9.3 Drivers</h4><p>Driver යනු OS එකට hardware device එකක් සමඟ සන්නිවේදනය කිරීමට උපකාරී software එකකි. Chipset, graphics, audio, LAN/Wi-Fi සහ printer drivers උදාහරණ වේ. නිෂ්පාදකයාගේ official support page භාවිත කරන්න.</p>
+</div></details>
+
+<details class="module" id="m10"><summary>10. Computer Networking Fundamentals</summary><div class="module-body">
+<img src="color.png" height="100%" width="90%"></img>
+</div></details>
+
+<details class="module" id="m11"><summary>11. Troubleshooting & Fault Diagnosis</summary><div class="module-body">
+<h4>11.1 නිවැරදි troubleshooting ක්‍රමය</h4><p>Problem එක අසන්න → symptoms ලියන්න → visual inspection → simplest checks first → possible causes සීමා කරන්න → එකවර එක වෙනසක් කරන්න → test → result document කරන්න.</p>
+<div class="tablewrap"><table><tr><th>Problem</th><th>Possible causes / checks</th></tr><tr><td>No power</td><td>Outlet, power cable, PSU switch, front-panel switch wiring, PSU, motherboard.</td></tr><tr><td>Power on, no display</td><td>Monitor/input, display cable, RAM seating, GPU, CPU power, POST indicators.</td></tr><tr><td>Repeated restart</td><td>Overheating, RAM, PSU instability, short circuit, firmware settings.</td></tr><tr><td>Slow computer</td><td>Startup apps, low RAM, storage health, malware, background load, thermal throttling.</td></tr><tr><td>No internet</td><td>Wi-Fi/Ethernet status, cable, IP address, gateway, DNS, router/ISP.</td></tr><tr><td>No sound</td><td>Output device selection, mute/volume, driver, cable, speaker/headphone test.</td></tr></table></div>
+<h4>11.2 Multimeter basics</h4><p>Multimeter එක voltage, resistance සහ continuity වැනි electrical quantities මැනීමට භාවිත කරයි. Meter mode සහ probe sockets නිවැරදිව තෝරන්න. Resistance/continuity පරීක්ෂා කරන්නේ circuit එක power-off සහ safely isolated වූ විට පමණි. Live mains testing පුහුණුව නොමැතිව නොකරන්න.</p>
+<h4>11.3 Diagnostic approach</h4><p>Known-good compatible component එකකින් cross-test කිරීමෙන් fault එක component එකට සම්බන්ධද යන්න තහවුරු කළ හැක. Data loss අවදානමක් තිබේ නම් repair කිරීමට පෙර backup/consent ලබාගන්න.</p></div></details>
+
+<details class="module" id="m12"><summary>12. Preventive Maintenance, Customer Service & Documentation</summary><div class="module-body">
+<h4>12.1 Preventive maintenance</h4><p>Dust cleaning, fan/airflow inspection, cable management, storage health checks, software updates, malware protection සහ backup verification නිසි කාලසටහනකට කරන්න.</p>
+<h4>12.2 Customer service workflow</h4><ol><li>Customer complaint එක නිවැරදිව අසන්න.</li><li>Device condition සහ accessories සටහන් කරන්න.</li><li>Data privacy සහ backup ගැන දැනුවත් කරන්න.</li><li>Diagnosis සහ estimated cost පැහැදිලි කර approval ලබාගන්න.</li><li>Repair/test කර results ලියන්න.</li><li>Customer ට completed work සහ basic care උපදෙස් දෙන්න.</li></ol>
+<h4>12.3 Service report sample fields</h4><p>Customer name/reference, device make/model, serial number, reported fault, inspection findings, work performed, parts replaced, test results, date, technician and customer approval.</p>
+<div class="callout"><b>Professional habit:</b> Customer files රහසිගතව තබාගන්න. අවසරයකින් තොරව personal data බලන්න, copy කරන්න හෝ share කරන්න එපා.</div></div></details>
+</div></div></div></section>
+
+<section class="section" id="practical"><div class="wrap"><div class="section-head"><div><h2>Practical workshop checklist</h2><div class="muted">මෙම කාර්යයන් පුහුණු කර tick කරන්න.</div></div></div><div class="card checklist">
+<label><input type="checkbox"> ESD safety සහ workshop tools නිවැරදිව භාවිත කළ හැක.</label>
+<label><input type="checkbox"> Motherboard, CPU, RAM, storage සහ PSU හඳුනාගත හැක.</label>
+<label><input type="checkbox"> Desktop PC එකක් ආරක්ෂිතව disassemble කළ හැක.</label>
+<label><input type="checkbox"> Desktop PC එකක් නිවැරදි අනුපිළිවෙළට assemble කළ හැක.</label>
+<label><input type="checkbox"> BIOS/UEFI වෙත පිවිස boot order පරීක්ෂා කළ හැක.</label>
+<label><input type="checkbox"> Bootable USB එකකින් OS install කළ හැක.</label>
+<label><input type="checkbox"> Drivers install කර Device Manager පරීක්ෂා කළ හැක.</label>
+<label><input type="checkbox"> Ethernet cable termination සහ basic network test කළ හැක.</label>
+<label><input type="checkbox"> No power / no display fault එකක් systematic ලෙස diagnose කළ හැක.</label>
+<label><input type="checkbox"> Repair report එකක් ලියා final testing කළ හැක.</label>
+</div></div></section>
+
+<section class="section" id="exam" style="background:#edf2fa"><div class="wrap"><div class="section-head"><div><h2>NVQ 4 Exam Preparation</h2><div class="muted">Sample revision quiz — select answers and check your score.</div></div></div><div class="two"><div class="quizbox" id="quiz">
+<div class="q" data-answer="b"><b>1. ESD යන්නෙන් අදහස් කරන්නේ කුමක්ද?</b><label><input type="radio" name="q1" value="a"> Electronic System Driver</label><label><input type="radio" name="q1" value="b"> Electrostatic Discharge</label><label><input type="radio" name="q1" value="c"> External Storage Device</label></div>
+<div class="q" data-answer="a"><b>2. Volatile memory එක කුමක්ද?</b><label><input type="radio" name="q2" value="a"> RAM</label><label><input type="radio" name="q2" value="b"> SSD</label><label><input type="radio" name="q2" value="c"> ROM</label></div>
+<div class="q" data-answer="c"><b>3. POST සිදුවන්නේ කුමන අවස්ථාවේද?</b><label><input type="radio" name="q3" value="a"> Printing</label><label><input type="radio" name="q3" value="b"> Shutdown</label><label><input type="radio" name="q3" value="c"> Startup</label></div>
+<div class="q" data-answer="b"><b>4. Straight-through cable එකක දෙපස wiring standard එක කෙසේද?</b><label><input type="radio" name="q4" value="a"> A සහ B</label><label><input type="radio" name="q4" value="b"> දෙපසම A හෝ දෙපසම B</label><label><input type="radio" name="q4" value="c"> දෙපසම වෙනස්</label></div>
+<div class="q" data-answer="a"><b>5. IP configuration පෙන්වන Windows command එක?</b><label><input type="radio" name="q5" value="a"> ipconfig</label><label><input type="radio" name="q5" value="b"> format</label><label><input type="radio" name="q5" value="c"> taskkill</label></div>
+<button class="btn" onclick="checkQuiz()">Check answers</button><div class="result" id="quizResult" aria-live="polite"></div></div>
+<div class="card"><h3>Exam practice</h3><ol><li>Motherboard එකේ කාර්යයන් පහක් ලියන්න.</li><li>RAM සහ ROM අතර වෙනස්කම් තුනක් ලියන්න.</li><li>HDD සහ SSD සසඳන්න.</li><li>ESD ආරක්ෂාව අවශ්‍ය වන්නේ ඇයි?</li><li>POST සහ BIOS/UEFI පැහැදිලි කරන්න.</li><li>PC එකක් assemble කරන පියවර ලියන්න.</li><li>Router සහ switch අතර වෙනස ලියන්න.</li><li>No display fault එකක් diagnose කරන ක්‍රමය ලියන්න.</li><li>Preventive maintenance කාර්යයන් පහක් සඳහන් කරන්න.</li><li>Service report එකක ඇතුළත් කළ යුතු තොරතුරු ලියන්න.</li></ol><div class="callout">Exam answers ලියන විට definition + function + example ලෙස පිළිතුර සකස් කරන්න. Technical terms English වලින් නිවැරදිව ලියන්න.</div></div></div></div></section>
+
+<section class="section" id="glossary"><div class="wrap"><div class="section-head"><div><h2>Technical English → Sinhala Glossary</h2><div class="muted">විභාගයට වැදගත් technical words.</div></div></div><div class="glossary">
+<div class="term"><b>Motherboard</b> — ප්‍රධාන පරිපථ පුවරුව</div><div class="term"><b>Processor / CPU</b> — මධ්‍යම සැකසුම් ඒකකය</div><div class="term"><b>RAM</b> — තාවකාලික ප්‍රධාන මතකය</div><div class="term"><b>Storage</b> — දත්ත ගබඩා කිරීමේ උපාංගය</div><div class="term"><b>Power Supply</b> — විදුලි බල සැපයුම් ඒකකය</div><div class="term"><b>Peripheral</b> — බාහිර/අමතර උපාංගය</div><div class="term"><b>Driver</b> — උපාංග පාලක මෘදුකාංගය</div><div class="term"><b>Operating System</b> — මෙහෙයුම් පද්ධතිය</div><div class="term"><b>Booting</b> — පරිගණකය ආරම්භ කිරීම</div><div class="term"><b>Troubleshooting</b> — දෝෂ හඳුනාගෙන විසඳීම</div><div class="term"><b>Preventive Maintenance</b> — වැළැක්වීමේ නඩත්තුව</div><div class="term"><b>Network</b> — පරිගණක ජාලය</div><div class="term"><b>Firmware</b> — දෘඩාංග පාලනය කරන ස්ථිර මෘදුකාංගය</div><div class="term"><b>Voltage</b> — විදුලි විභව වෙනස</div><div class="term"><b>Continuity</b> — විදුලි සම්බන්ධතාව අඛණ්ඩද යන්න</div><div class="term"><b>Diagnosis</b> — දෝෂය නිශ්චය කිරීම</div>
+</div></div></section>
+
+<section class="section"><div class="wrap"><div class="card"></div></div></section>
+</main>
+<footer><div class="wrap"><b><center>HESADHU TECH • Computer Hardware Technician</b><p>Created by <strong>HESADHU SANSITHA.</strong>.</p><p><p><b>© 2026  All rights reserved.<b></p></center></div></footer>
+<script>
+function filterLessons(){const q=document.getElementById('lessonSearch').value.toLowerCase();document.querySelectorAll('.module').forEach(m=>{const match=m.innerText.toLowerCase().includes(q);m.classList.toggle('hide',!match);if(q&&match)m.open=true;});}
+function checkQuiz(){let score=0,total=0;document.querySelectorAll('#quiz .q').forEach(q=>{total++;const chosen=q.querySelector('input:checked');if(chosen&&chosen.value===q.dataset.answer)score++;});document.getElementById('quizResult').textContent='ඔබගේ ලකුණු: '+score+' / '+total+' — '+(score===total?'Excellent!':'නැවත පාඩම් කර උත්සාහ කරන්න.');}
+</script>
+</body></html>
